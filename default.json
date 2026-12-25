@@ -22,6 +22,12 @@
       "matchUpdateTypes": ["patch", "minor"],
       "automerge": true,
       "ignoreTests": false
+    },
+    {
+      "matchCurrentVersion": "<1.0.0",
+      "matchUpdateTypes": ["minor", "major"],
+      "automerge": false,
+      "matchPackageNames": ["*"]
     }
   ]
 }

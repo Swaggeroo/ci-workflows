@@ -120,7 +120,7 @@ This repository uses **Semantic Versioning** (`vMAJOR.MINOR.PATCH`):
 
 ### Shared Base Preset (`default.json`)
 
-This repository publishes a shared Renovate base preset in `default.json`. It enables `config:recommended`, `:dependencyDashboard`, `pre-commit`, `nix`, `gomodTidy`, automerged `lockFileMaintenance`, assigns `Swaggeroo` as reviewer, and automerges `patch`/`minor` updates **only after tests pass** (`ignoreTests: false`).
+This repository publishes a shared Renovate base preset in `default.json`. It enables `config:recommended`, `:dependencyDashboard`, `pre-commit`, `nix`, `gomodTidy`, automerged `lockFileMaintenance`, assigns `Swaggeroo` as reviewer, automerges `patch`/`minor` updates **only after tests pass** (`ignoreTests: false`), and excludes `0.x.x` `minor`/`major` updates from automerge.
 
 Use it from any repository with:
 
