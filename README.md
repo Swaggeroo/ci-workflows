@@ -118,6 +118,21 @@ This repository uses **Semantic Versioning** (`vMAJOR.MINOR.PATCH`):
 
 ## Renovate Configuration
 
+### Shared Base Preset (`default.json`)
+
+This repository publishes a shared Renovate base preset in `default.json`. It enables `config:recommended`, `:dependencyDashboard`, `pre-commit`, `nix`, `gomodTidy`, automerged `lockFileMaintenance`, assigns `Swaggeroo` as reviewer, and automerges `patch`/`minor` updates **only after tests pass** (`ignoreTests: false`).
+
+Use it from any repository with:
+
+```json
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>Swaggeroo/ci-workflows"]
+}
+```
+
+### Reusable Workflow References
+
 Renovate automatically detects and updates reusable workflow references in your caller repositories.
 
 When you push a new semver tag (e.g. `v1.1.0`), Renovate will automatically open pull requests in repositories using these workflows to bump the version tag.
